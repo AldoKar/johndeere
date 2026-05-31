@@ -11,7 +11,7 @@ type MowerModelProps = {
 };
 
 function MowerModel({ scale }: MowerModelProps) {
-  const { scene } = useGLTF("/revopoint_trackit_lawnmower_scan.glb");
+  const { scene } = useGLTF("/podadora.glb");
   const groupRef = useRef<THREE.Group>(null);
 
   // Constant rotation loop
@@ -103,4 +103,4 @@ export default function MowerCanvas({ modelScale = 0.001 }: MowerCanvasProps) {
 }
 
 // Preload the model
-useGLTF.preload("/revopoint_trackit_lawnmower_scan.glb");
+useGLTF.preload("/podadora.glb");
