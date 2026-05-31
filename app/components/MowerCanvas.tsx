@@ -84,7 +84,9 @@ export default function MowerCanvas({ modelScale = 0.001 }: MowerCanvasProps) {
           {/* Rim light from behind */}
           <pointLight position={[0, 3, -5]} intensity={0.4} color="#ffffff" />
 
-          <Environment preset="city" />
+          <Environment background={false} environmentIntensity={0.5}>
+            <ambientLight intensity={0.8} />
+          </Environment>
 
           <MowerModel scale={modelScale} />
 

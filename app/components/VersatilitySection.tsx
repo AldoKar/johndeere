@@ -64,7 +64,7 @@ export default function VersatilitySection() {
             fútbol, parques públicos y zonas comerciales impecables.
           </p>
 
-          <div className="mt-8">
+          <div className="mt-8 hidden md:block">
             <Link
               href="/dashboard"
               className="inline-flex items-center justify-center bg-jd-black text-jd-white font-bold tracking-widest text-sm md:text-base px-8 py-4 rounded-full shadow-xl hover:bg-gray-800 transition-all duration-300 transform hover:-translate-y-1"
@@ -75,13 +75,24 @@ export default function VersatilitySection() {
         </div>
 
         {/* Right image column */}
-        <div className="w-full md:w-1/2 relative h-400px] md:h-[600px] rounded-3xl overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.5)] border-4">
+        <div className="w-full md:w-1/2">
           <Image
-            src="/Z370_Front_Left_studio_graphic_1024x576_large_c0a8a13bbe1398715c5c206ca8ea684d82eeb7e2.jpg"
+            src="/Z370_Front_Left_studio_graphic_1024x576_large_c0a8a13bbe1398715c5c206ca8ea684d82eeb7e2.png"
             alt="Podadora Autónoma Z370r"
-            fill
-            className="object-cover"
+            width={1024}
+            height={576}
+            className="w-full h-auto object-contain"
           />
+        </div>
+
+        {/* Button below image on mobile only */}
+        <div className="w-full md:hidden flex justify-center">
+          <Link
+            href="/dashboard"
+            className="inline-flex items-center justify-center bg-jd-black text-jd-white font-bold tracking-widest text-sm px-8 py-4 rounded-full shadow-xl hover:bg-gray-800 transition-all duration-300 transform hover:-translate-y-1"
+          >
+            Abrir Dashboard de Control
+          </Link>
         </div>
       </div>
     </section>
